@@ -1,0 +1,51 @@
+<html>
+	<body>
+		<script>
+			var a=[9,8,7,6,5,4]
+			
+			/*1,even and odd index of array*/	
+			function even(){
+				document.write("Even index:")
+				for(var i=0;i<a.length;i+=2){
+					
+					document.write(a[i]+" ")
+			
+				}
+				document.write("<br>")
+				document.write("Odd index:")
+				for(var i=1;i<a.length;i+=2){
+					document.write(a[i]+" ")
+			
+				}
+			}	
+			even()
+			document.write("<br>")
+			/*2,sum of numbers*/	
+			function sumof(){
+				var sum=0
+				for(var i=0;i<a.length;i++){
+					sum=sum+a[i]
+			
+				}
+				document.write("Total sum:"+sum+"<br>")
+				
+			}
+			sumof()	
+			/*3,mutiply by 5*/
+			function multiple(){
+				var mul
+				document.write("Multiples:")
+				for(var i=0;i<a.length;i++){
+					mul=a[i]*5
+					document.write(mul+" ")
+				
+				}
+			
+			}
+			multiple()	
+				
+		</script>
+	
+	</body>
+
+</html>
